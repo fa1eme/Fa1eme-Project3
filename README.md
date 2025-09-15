@@ -1,6 +1,4 @@
-# Fa1eme_project3
-
-Named Entity Recognition (NER)
+# Named Entity Recognition (NER)
 
 This project is designed for labeling textual information based on various categories. The aim of this project is to identify and classify named entities in input texts. The categories include entities such as person names, organizations, locations, events, and time or date expressions. This project can be used in various fields, including Natural Language Processing (NLP) and information extraction.
 
